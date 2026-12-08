@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrunique.name.ng/sitemap.xml
