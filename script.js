@@ -1,6 +1,6 @@
 (() => {
   // ✏️ Edit your real details here (updates the whole site)
-  const CONFIG = { email: 'hello@optimistcreation.com', phone: '+234 800 000 0000' };
+  const CONFIG = { email: 'hello@optimistcreation.com', phone: '+234 705 647 6628' };
 
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const root = document.documentElement;
